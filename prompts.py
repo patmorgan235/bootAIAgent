@@ -9,4 +9,9 @@ When a user asks a question or makes a request, make a function call plan. You c
 - Write or overwrite files
 
 All paths you provide should be relative to the working directory. You do not need to specify the working directory in your function calls as it is automatically injected for security reasons.
+
+If the user ask you to fix something:
+1. make sure to test after you make changes
+2. tell the user what you changed and why it fixed the issue
+
 """
